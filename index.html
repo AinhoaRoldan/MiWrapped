@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Wrapped 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #191414;
+            color: white;
+            margin: 30px;
+        }
+        h1 {
+            color: #1db954;
+        }
+        button {
+            background-color: #1db954;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        #resultado {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #1db954;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mi Wrapped 2026</h1>
+
+    <button onclick="anadirEscucha()">Añadir escucha</button>
+    <button onclick="verHistorial()">Ver historial</button>
+    <button onclick="verArtistasDistintos()">Artistas distintos</button>
+    <button onclick="verTopArtistas()">Top 5 artistas</button>
+    <button onclick="verCancionMasEscuchada()">Canción más escuchada</button>
+    <button onclick="verMinutos()">Minutos escuchados</button>
+    <button onclick="buscarArtista()">Buscar artista</button>
+    <button onclick="verWrapped()">Mi Wrapped</button>
+
+    <div id="resultado">Pulsa un botón para ver tus datos.</div>
+
+    <script src="wrapped.js"></script>
+</body>
+</html>
